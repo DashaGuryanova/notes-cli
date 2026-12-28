@@ -407,3 +407,14 @@ tail -20 data/app.log
 [2026-12-28 07:47:47] [DEBUG] build_filters вернула []
 [2026-12-28 07:47:47] [DEBUG] Шаги конвейера: []
 [2026-12-28 07:47:47] [INFO] Обработано: 4 -> 4 заметок, результат: data/output.json
+
+## Приложение В. История коммитов
+
+9438de5 feat: initial project structure and notes data
+977a53d feat: add closure factories (transformers)
+b68ef59 feat: add NotesPipeline (processor)
+655c38e feat: add NoteBook analyzer with magic methods
+3fe9f50 feat: add decorators and logging setup
+ddee5a8 test: add unit tests with coverage 99%
+7eade09 chore: add profiling scripts (cProfile, timeit)
+2c78043 (HEAD -> master) chore: finalize project
