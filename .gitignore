@@ -5,3 +5,4 @@ htmlcov/
 .venv/
 data/app.log
 data/output.json
+*.swp
