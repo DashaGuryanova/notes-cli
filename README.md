@@ -105,6 +105,25 @@ JSON-массив объектов:
 
     python main.py --after-date 2026-12-01
 
+## Установка
+
+Склонируйте репозиторий и установите зависимости:
+
+```bash
+git clone https://github.com/DashaGuryanova/notes-cli.git
+cd notes-cli
+
+# создание и активация виртуального окружения
+python3 -m venv .venv
+source .venv/bin/activate        # Linux/macOS
+# .venv\Scripts\activate          # Windows (PowerShell: .venv\Scripts\Activate.ps1)
+
+# установка зависимостей
+pip install -r requirements.txt
+
+# запуск
+python main.py --all
+
 
 ## Ссылка на репозиторий
 
