@@ -104,3 +104,8 @@ JSON-массив объектов:
 Фильтр по дате:
 
     python main.py --after-date 2026-12-01
+
+
+## Ссылка на репозиторий
+
+https://github.com/DashaGuryanova/notes-cli.git
