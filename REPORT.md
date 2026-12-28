@@ -418,3 +418,7 @@ b68ef59 feat: add NotesPipeline (processor)
 ddee5a8 test: add unit tests with coverage 99%
 7eade09 chore: add profiling scripts (cProfile, timeit)
 2c78043 (HEAD -> master) chore: finalize project
+
+## Ссылка на репозиторий
+
+https://github.com/DashaGuryanova/notes-cli.git
