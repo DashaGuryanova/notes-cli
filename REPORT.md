@@ -212,24 +212,24 @@ tests/test_pipeline.py::test_process_empty_pipeline PASSED                      
 
 ## 4.3. Отчёт о покрытии кода
 
-Name                                     Stmts   Miss  Cover   Missing
-----------------------------------------------------------------------
-conftest.py                                  5      1    80%   7
-main.py                                     80      9    89%   123-130, 134
-src/notescli/analyzers/analyzer.py          64      1    98%   61
-src/notescli/decorators/tools.py            52      0   100%
-src/notescli/factories/transformers.py      29      0   100%
-src/notescli/logger.py                      19      1    95%   19
-src/notescli/pipeline/processor.py          14      0   100%
-tests/test_analyzers.py                     40      0   100%
-tests/test_decorators.py                    57      1    98%   65
-tests/test_edge_cases.py                    51      0   100%
-tests/test_factories.py                     33      0   100%
-tests/test_logger.py                        27      2    93%   14-15
-tests/test_main.py                          55      0   100%
-tests/test_pipeline.py                      14      0   100%
-----------------------------------------------------------------------
-TOTAL                                      540     15    97%
+Name                                    Stmts   Miss   Cover  Missing
+------------------------------------------------------------------
+conftest.py                                 5      1     80%  7
+main.py                                    80      9     89%  123-130, 134
+src/notescli/analyzers/analyzer.py         64      1     98%  61
+src/notescli/decorators/tools.py           52      0    100%
+src/notescli/factories/transformers.py     29      0    100%
+src/notescli/logger.py                     19      1     95%  19
+src/notescli/pipeline/processor.py         14      0    100%
+tests/test_analyzers.py                    40      0    100%
+tests/test_decorators.py                   57      1     98%  65
+tests/test_edge_cases.py                   51      0    100%
+tests/test_factories.py                    33      0    100%
+tests/test_logger.py                       27      2     93%  14-15
+tests/test_main.py                         55      0    100%
+tests/test_pipeline.py                     14      0    100%
+------------------------------------------------------------------
+TOTAL                                     540     15     97%
 
 ## 4.4. Что покрывают тесты
 
